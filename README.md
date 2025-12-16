@@ -31,10 +31,9 @@ Others will be remembered.
 
 The difference is not meaning.
 The difference is fixation.
-
-0x40f5544f48364e919f9f58f3cd07f621b57383aa056153e3da8b00f9d435ada8
 “This repository exists as a public canonical reference.”
 This is not a product
 This is not a marketplace
 This is not an NFT collection
 Moment #0 fixed.
+On-chain fixation: https://etherscan.io/tx/0x40f5544f48364e919f9f58f3cd07f621b57383aa056153e3da8b00f9d435ada8
